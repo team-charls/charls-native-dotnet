@@ -1,5 +1,9 @@
+5.0.1
+ - Updated CharLS to v2.4.6
+
 5.0.0
  - Removed support for .NET 8.0
  - Removed support for .NET 9.0
  - Added support for .NET 11.0
 
+Older version changes can be found in CHANGELOG.md in the repository
