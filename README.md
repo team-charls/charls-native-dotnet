@@ -68,7 +68,7 @@ to convert common image types like .bmp, .png and .jpg to .jls (JPEG-LS).
 
 * Use CMake to build the native C++ shared library, see the CharLS project
 how to do that. When building with Visual Studio, this step can be skipped.
-* Use the .NET 11.0 CLI or Visual Studio 2026 (v18.12 or newer) to build
+* Use the .NET 11.0 CLI or Visual Studio 2026 (v18.13 or newer) to build
 the solution file CharLSNativeDotNet.slnx.
   For example: `dotnet build && dotnet test && dotnet publish` to build the nuget package.
 

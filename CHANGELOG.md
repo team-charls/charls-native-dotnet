@@ -5,7 +5,13 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](http://keepachangelog.com/) and this
 project adheres to [Semantic Versioning](http://semver.org/).
 
-## [5.0.0 - 2026-11-14]
+## [5.0.1] - 2026-12-25
+
+### Changed
+
+- Updated CharLS binary for Windows to v2.4.6
+
+## [5.0.0] - 2026-11-14
 
 ### Added
 
@@ -20,19 +26,19 @@ project adheres to [Semantic Versioning](http://semver.org/).
 
 - Updated referenced NuGet packages.
 
-## [4.1.3 - 2026-10-13]
+## [4.1.3] - 2026-10-13
 
 ### Changed
 
 - Updated CharLS binary for Windows to v2.4.5
 
-## [4.1.1 - 2026-06-08]
+## [4.1.1] - 2026-06-08
 
 ### Changed
 
 - Updated CharLS binary for Windows to v2.4.4.
 
-## [4.1.0 - 2026-05-23]
+## [4.1.0] - 2026-05-23
 
 ### Changed
 
@@ -45,7 +51,7 @@ project adheres to [Semantic Versioning](http://semver.org/).
 
 - Support for .NET 10
 
-## [4.0.0 - 2024-11-13]
+## [4.0.0] - 2024-11-13
 
 ### Added
 
@@ -62,7 +68,7 @@ property has been removed.
 - Removed support for .NET 6 (.NET 6 is end of support since 2024-11-12).
 - Removed support for .NET 7 (.NET 7 is end of support since 2024-05-14).
 
-## [3.2.0 - 2023-11-24]
+## [3.2.0] - 2023-11-24
 
 ### Added
 
@@ -72,7 +78,7 @@ property has been removed.
 
 - CharLS Windows DLLs updated to v2.4.2.
 
-## [3.1.0 - 2023-4-14]
+## [3.1.0] - 2023-04-14
 
 ### Added
 
@@ -83,13 +89,13 @@ property has been removed.
 - Fixed [#45](https://github.com/team-charls/charls-native-dotnet/issues/45),
 Callbacks AtCommentHandler and AtApplicationDataHandler fail in x86 mode on Windows.
 
-## [3.0.1 - 2023-1-2]
+## [3.0.1] - 2023-01-02
 
 ### Changed
 
 - CharLS Windows DLLs updated to v2.4.1.
 
-## [3.0.0 - 2022-12-31]
+## [3.0.0] - 2022-12-31
 
 ### Added
 
@@ -100,7 +106,7 @@ Callbacks AtCommentHandler and AtApplicationDataHandler fail in x86 mode on Wind
 - Added support to write and read JPEG Application Data segments.
 - Added support to validate SPIFF headers.
 
-## [2.0.0 - 2022-6-5]
+## [2.0.0] - 2022-06-05
 
 ### Added
 
@@ -117,7 +123,7 @@ a larger destination buffer.
 
 - CharLS Windows DLLs updated to v2.3.4 + c6af80b.
 
-## [1.2.0 - 2021-12-5]
+## [1.2.0] - 2021-12-05
 
 ### Added
 
@@ -129,7 +135,7 @@ a larger destination buffer.
 - Added missing JpegLSError enumerations.
 - CharLS Windows DLLs updated to v2.2.1 + bea1c0.
 
-## [1.1.0 - 2021-5-8]
+## [1.1.0] - 2021-05-08
 
 ### Added
 
@@ -139,7 +145,7 @@ a larger destination buffer.
 
 - CharLS Windows DLLs updated to v2.2.1+42c3a58.
 
-## [1.0.0 - 2021-1-24]
+## [1.0.0] - 2021-01-24
 
 ### Added
 
