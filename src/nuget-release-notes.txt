@@ -1,3 +1,6 @@
+5.0.2
+ - Updated CharLS to v2.4.7
+
 5.0.1
  - Updated CharLS to v2.4.6
 

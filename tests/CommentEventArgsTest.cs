@@ -6,7 +6,7 @@ using NUnit.Framework;
 namespace CharLS.Native.Test;
 
 [TestFixture]
-internal class CommentEventArgsTest
+internal sealed class CommentEventArgsTest
 {
     [Test]
     public void Create()

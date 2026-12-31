@@ -1,9 +1,22 @@
+<!--
+  SPDX-FileCopyrightText: © 2018 Team CharLS
+  SPDX-License-Identifier: BSD-3-Clause
+-->
+
+<!-- markdownlint-disable MD024 -->
+
 # Changelog
 
 All notable changes to this project are documented in this file.
 
 The format is based on [Keep a Changelog](http://keepachangelog.com/) and this
 project adheres to [Semantic Versioning](http://semver.org/).
+
+## [5.0.2] - 2026-12-31
+
+### Changed
+
+- Updated CharLS binary for Windows to v2.4.7
 
 ## [5.0.1] - 2026-12-25
 
