@@ -273,25 +273,6 @@ public sealed class JpegLSDecoder : IDisposable
     }
 
     /// <summary>
-    /// Validates a SPIFF header with the FrameInfo.
-    /// </summary>
-    /// <param name="spiffHeader">Reference to a SPIFF header that will be validated.</param>
-    /// <exception cref="InvalidDataException">Thrown when the SPIFF header is not valid.</exception>
-    public void ValidateSpiffHeader(SpiffHeader spiffHeader)
-    {
-        var frameInfo = new FrameInfoNative
-        {
-            BitsPerSample = FrameInfo.BitsPerSample,
-            ComponentCount = FrameInfo.ComponentCount,
-            Height = (uint)FrameInfo.Height,
-            Width = (uint)FrameInfo.Width
-        };
-        var spiffHeaderNative = new SpiffHeaderNative(spiffHeader);
-
-        HandleJpegLSError(CharLSValidateSpiffHeader(ref spiffHeaderNative, ref frameInfo));
-    }
-
-    /// <summary>
     /// Reads the header of the JPEG-LS stream.
     /// After calling this method, the informational properties can be obtained.
     /// </summary>
@@ -340,6 +321,25 @@ public sealed class JpegLSDecoder : IDisposable
     {
         HandleJpegLSError(CharLSDecodeToBuffer(_decoder, ref MemoryMarshal.GetReference(destination),
             (nuint)destination.Length, ConvertStrideToUint32(stride)));
+    }
+
+    /// <summary>
+    /// Validates a SPIFF header with the FrameInfo.
+    /// </summary>
+    /// <param name="spiffHeader">Reference to a SPIFF header that will be validated.</param>
+    /// <exception cref="InvalidDataException">Thrown when the SPIFF header is not valid.</exception>
+    public void ValidateSpiffHeader(SpiffHeader spiffHeader)
+    {
+        var frameInfo = new FrameInfoNative
+        {
+            BitsPerSample = FrameInfo.BitsPerSample,
+            ComponentCount = FrameInfo.ComponentCount,
+            Height = (uint)FrameInfo.Height,
+            Width = (uint)FrameInfo.Width
+        };
+        var spiffHeaderNative = new SpiffHeaderNative(spiffHeader);
+
+        HandleJpegLSError(CharLSValidateSpiffHeader(ref spiffHeaderNative, ref frameInfo));
     }
 
     [SuppressMessage("Usage", "CA2201:Do not raise reserved exception types", Justification = "CharLSCreateDecoder will only fail in an out of memory condition")]

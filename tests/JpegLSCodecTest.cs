@@ -69,7 +69,7 @@ internal sealed class JpegLSCodecTest
         encoder.FrameInfo = info;
 
         encoder.Destination = new byte[encoder.EstimatedDestinationSize];
-        encoder.Encode(uncompressedOriginal);
+        EncodeWithStride(encoder, uncompressedOriginal, JpegLSEncoder.AutoCalculateStride);
 
         using JpegLSDecoder decoder = new(encoder.EncodedData);
         Assert.That(decoder.FrameInfo, Is.EqualTo(info));
@@ -345,9 +345,14 @@ internal sealed class JpegLSCodecTest
         }
     }
 
-    private static byte[] Decode(byte[] source)
+    private static byte[] Decode(byte[] source, int stride = JpegLSDecoder.AutoCalculateStride)
     {
         using JpegLSDecoder decoder = new(source);
-        return decoder.Decode();
+        return decoder.Decode(stride);
+    }
+
+    private static void EncodeWithStride(JpegLSEncoder encoder, ReadOnlySpan<byte> source, int stride)
+    {
+        encoder.Encode(source, stride);
     }
 }

@@ -6,7 +6,7 @@ using NUnit.Framework;
 namespace CharLS.Native.Test;
 
 [TestFixture]
-internal class ApplicationDataEventArgsTest
+internal sealed class ApplicationDataEventArgsTest
 {
     [Test]
     public void Create()

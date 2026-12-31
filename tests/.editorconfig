@@ -1,0 +1,7 @@
+# Copyright (c) Team CharLS.
+# SPDX-License-Identifier: BSD-3-Clause
+
+[*.cs]
+
+# Prevent false warnings caused by Assert.Throws
+resharper_access_to_disposed_closure_highlighting = none
