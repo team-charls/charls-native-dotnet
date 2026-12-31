@@ -323,8 +323,12 @@ public sealed class JpegLSDecoder : IDisposable
             (nuint)destination.Length, ConvertStrideToUint32(stride)));
     }
 
+    /// <summary>
+    /// Validates a SPIFF header with the FrameInfo.
+    /// </summary>
+    /// <param name="spiffHeader">Reference to a SPIFF header that will be validated.</param>
     /// <exception cref="InvalidDataException">Thrown when the SPIFF header is not valid.</exception>
-    private void ValidateSpiffHeader(SpiffHeader spiffHeader)
+    public void ValidateSpiffHeader(SpiffHeader spiffHeader)
     {
         var frameInfo = new FrameInfoNative
         {
